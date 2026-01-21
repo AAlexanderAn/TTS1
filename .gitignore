@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Models and weights
+*.pth
+
+# Audio outputs
+*.wav
+
+# Downloaded TTS models
+tts_models--multilingual--multi-dataset--xtts_v2/
+
+# Other generated files
+bulk_outputs/

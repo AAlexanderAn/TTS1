@@ -1,0 +1,6 @@
+streamlit==1.50.0
+TTS==0.22.0
+torch==2.1.2
+torchaudio==2.1.2
+pandas==1.5.3
+numpy==1.23.0
